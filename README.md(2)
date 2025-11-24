@@ -1,0 +1,13 @@
+This assignment focuses on applying collaborative software development practices using GitHub. 
+The main objective is to implement GitHub Actions to automatically check code quality through linting, 
+manage collaboration by inviting team members, and enforce a structured review process before merging 
+changes into the main branch.
+
+Throughout this assignment, GitHub Actions will be used to identify coding errors and ensure consistency 
+by running automated linting checks whenever code is pushed or a pull request is created. 
+Additionally, collaborators will be added to the repository and required to review and approve development 
+work before it is merged, reinforcing proper version control and teamwork standards.
+
+By completing these steps, this assignment demonstrates the ability to maintain clean code, 
+follow professional development workflows, and apply continuous integration practices in a 
+real-world project environment.
